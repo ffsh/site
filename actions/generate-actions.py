@@ -14,6 +14,7 @@ on:
       - 2022.*
       - 2023.*
       - 2025.*
+      - 2026.*
 jobs:
   build_firmware:
     strategy:
@@ -23,7 +24,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v6
+        uses: actions/checkout@v7
         with:
           submodules: recursive
           fetch-depth: 0

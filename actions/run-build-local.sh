@@ -3,7 +3,7 @@
 set -e
 
 # Change this to give your build a different version
-export GLUON_RELEASE=2025.1.3.0
+export GLUON_RELEASE=2026.1.0.0
 
 # Don't change these
 export BROKEN=0

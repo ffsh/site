@@ -68,6 +68,7 @@ local pkgs_usb_net = {
     'kmod-usb-net',
     'kmod-usb-net-asix',
     'kmod-usb-net-asix-ax88179',
+    'kmod-usb-net-cdc-ncm',
     'kmod-usb-net-cdc-eem',
     'kmod-usb-net-cdc-ether',
     'kmod-usb-net-cdc-subset',
