@@ -1,2 +1,8 @@
-# Ignore everything
-**
+# Keep Docker build contexts small while preserving repository build inputs.
+.git
+.github
+output
+.subversion
+.wget-hsts
+gluon/output
+gluon/dl

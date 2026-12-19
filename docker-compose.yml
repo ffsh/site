@@ -1,0 +1,15 @@
+services:
+  gluon-local:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: gluon-local
+    working_dir: /gluon
+    volumes:
+      - .:/gluon
+      - gluon-ccache:/gluon/.ccache
+    stdin_open: true
+    tty: true
+
+volumes:
+  gluon-ccache:

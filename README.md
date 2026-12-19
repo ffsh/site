@@ -116,3 +116,12 @@ Mit `docker image ls` kannst du prüfen ob du schon ein gluon image hast und wie
 docker buildx build . --tag gluon
 docker run --mount type=bind,source=$(pwd),target=/gluon gluon
 ```
+
+Für Shell und gezielte Builds stehen eigene Entry-Point-Argumente zur Verfügung:
+
+```bash
+docker compose run --rm gluon-local --shell
+docker compose run --rm gluon-local --build ath79-generic
+```
+
+Ohne Argumente führt `gluon-local` weiterhin `actions/run-build-local.sh` aus.
